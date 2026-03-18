@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Galería</title>
+        <link rel ="stylesheet" href="styles/main.css">
+    </head>
+    <body>
+        <header>
+            <h1>Galería de Imágenes</h1>
+            <div>
+                <input type="text" id="busqueda" placeholder="Buscar imágenes...">
+                <button id="buscar">Buscar</button>
+            </div>
+
+            <div>
+                <button id="claro">Modo Claro</button>
+                <button id="oscuro">Modo Oscuro</button>
+                <button id="personalizado">Modo Personalizado</button>
+            </div>
+
+            <button id="añadir">Añadir nueva tarjeta</button>
+            
+        </header>
+
+        <main id="galeria"> 
+        
+        </main>
+
+        <footer>
+            <p> Marco Villamediana - Trabajo 2ev - Lenguaje de Marcas</p>
+        </footer>
+
+        <div id = "modalAñadir" class="modal" style="display:none">
+            <div>
+                <h3>Añadir Nueva Tarjeta</h3>
+                <input type="text" id="titulo" placeholder="Título">
+                <textarea id="descripcion" placeholder="Descripción"></textarea>
+                <input type="file" id = "imagen" >
+                <button id="guardar">Guardar</button>
+                <button onclick="cerrarModal()">Cancelar</button>
+            </div>
+        </div>
+
+        <div id="modalColoresPersonalizados" class="modal" style="display:none">
+
+            <div>
+                <h3>Fondo</h3>
+                <input type="color" id="colorHeader">
+                <input type="color" id="colorFooter">
+                <input type="color" id="colorMain">
+                <button id="aplicarEstilos">Aplicar estilos</button>
+                <button onclick="cerrarModalColoresPersonalizados()">Cancelar</button>
+            </div>
+        </div>
+
+    <script src="scripts/main.js"></script>
+    </body>
+</html>

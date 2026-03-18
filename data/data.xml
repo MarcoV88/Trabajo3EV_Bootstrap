@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<estadios>
+
+    <estadio>
+        <nombre>Camp Nou</nombre>
+        <texto>Campo del Fútbol Club Barcelona, con una capacidad de 99.354</texto>
+        <imagen>https://www.fcbarcelona.es/es/club/noticias/4393980/el-primer-equipo-de-futbol-masculino-vuelve-al-spotify-camp-nou-con-un-entrenamiento-a-puerta-abierta</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Santiago Bernabeu</nombre>
+        <texto>Estadio del Real Madrid, con capacidad para 81.044 espectadores</texto>
+        <imagen>https://www.papelpintado.com/santiago-bernabacu.html</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Old Trafford</nombre>
+        <texto>"Teatro de los Sueños", estadio del Manchester United con 74.140 asientos</texto>
+        <imagen>https://upload.wikimedia.org/wikipedia/commons/3/33/Manchester_United_Panorama_%288051523746%29.jpg</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>La Bombonera</nombre>
+        <texto>Estadio de Boca Juniors, con capacidad para 54.000 personas</texto>
+        <imagen>https://www.assistcard.com/pe/la-bombonera</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Maracaná</nombre>
+        <texto>Legendario estadio de Brasil, con capacidad para 78.838 espectadores</texto>
+        <imagen>https://es.wikipedia.org/wiki/Estadio_de_Maracan%C3%A1</imagen>
+    </estadio>
+
+</estadios>

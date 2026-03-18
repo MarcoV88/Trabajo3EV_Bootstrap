@@ -1,0 +1,12 @@
+body {
+    background-color: white;
+    font-family: Arial;
+    margin: 0;
+    display: flex;
+}
+
+header {
+    background-color: black;
+    padding : 20px;
+    display: flex;
+}
