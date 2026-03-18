@@ -8,16 +8,19 @@
     </head>
     <body>
         <header>
-            <h1>Galería de Imágenes</h1>
+            <h1>Top 10 Estadios más famosos del mundo</h1>
             <div>
-                <input type="text" id="busqueda" placeholder="Buscar imágenes...">
+                <input type="text" id="busqueda" placeholder="Buscar estadios...">
                 <button id="buscar">Buscar</button>
             </div>
 
             <div>
-                <button id="claro">Modo Claro</button>
-                <button id="oscuro">Modo Oscuro</button>
-                <button id="personalizado">Modo Personalizado</button>
+                <label for="selectorTemas">Seleccionar Tema:</label>
+                <select id="selectorTemas">
+                    <option value="claro">Modo Claro</option>
+                    <option value="oscuro">Modo Oscuro</option>
+                    <option value="personalizado">Modo Personalizado</option>
+                </select>
             </div>
 
             <button id="añadir">Añadir nueva tarjeta</button>
@@ -25,11 +28,10 @@
         </header>
 
         <main id="galeria"> 
-        
         </main>
-
+        
         <footer>
-            <p> Marco Villamediana - Trabajo 2ev - Lenguaje de Marcas</p>
+            <p> Marco Villamediana - Estadios de fútbol - Lenguaje de Marcas</p>
         </footer>
 
         <div id = "modalAñadir" class="modal" style="display:none">
@@ -55,6 +57,6 @@
             </div>
         </div>
 
-    <script src="scripts/main.js"></script>
+    <script src="scripts/script.js" defer></script>
     </body>
 </html>

@@ -11,7 +11,13 @@
             <h1>Galería de Imágenes</h1>
             <button id="acceso">Acceder</button> 
         </div>
-        // He colocado el script al final del body por recomendación del profesor de programación
-        <script src="scripts/script.js"></script>
+        <!--He colocado el script al final del body por recomendación del profesor de programación!-->
+        <script>
+            const acceso = document.getElementById("acceso")
+
+            acceso.addEventListener("click", function(){
+                window.location.href = "main.html"
+            })
+        </script>
     </body>
 </html>

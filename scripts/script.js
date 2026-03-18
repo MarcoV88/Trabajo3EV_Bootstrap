@@ -1,20 +1,17 @@
 const galeria = document.getElementById("galeria");
 const btnBuscar = document.getElementById("buscar");
-const btnClaro = document.getElementById("claro");
-const btnOscuro = document.getElementById("oscuro");
-const btnPersonalizado = document.getElementById("personalizado");
-const btnAnadir = document.getElementById("anadir");
+const selectorTemas = document.getElementById("selectorTemas");
+const btnAñadir = document.getElementById("añadir");
 const btnGuardar = document.getElementById("guardar");
 const btnAplicar = document.getElementById("aplicarEstilos");
-
 const inputBusqueda = document.getElementById("busqueda");
-const modalAnadir = document.getElementById("modalAnadir");
+const modalAñadir = document.getElementById("modalAñadir");
 const modalColores = document.getElementById("modalColoresPersonalizados");
 
 let totalTarjetas = 0;
 let modoOscuro = false;
 
-fetch("data/data.xml").then((response) => response.text())
+fetch("../data/data.xml").then((response) => response.text())
     .then((data) => {
 
         const parser = new DOMParser();
@@ -61,19 +58,23 @@ function buscarTarjetas(){
     });
 }
 
-btnClaro.addEventListener("click", function(){
-    document.body.classList.remove("oscuro");
-    modoOscuro = false;
-});
+if (selectorTemas) {
+    selectorTemas.addEventListener("change", function() {
+        const tema = selectorTemas.value;
 
-btnOscuro.addEventListener("click", function(){
-    document.body.classList.add("oscuro");
-    modoOscuro = true;
-});
-
-btnPersonalizado.addEventListener("click", function(){
-    modalColores.style.display = "flex";
-});
+        if (tema === "claro") {
+            document.body.classList.remove("oscuro");
+            modoOscuro = false;
+        } 
+        else if (tema === "oscuro") {
+            document.body.classList.add("oscuro");
+            modoOscuro = true;
+        } 
+        else if (tema === "personalizado") {
+            modalColores.style.display = "flex";
+        }
+    });
+}
 
 btnAplicar.addEventListener("click", function(){
     
@@ -88,8 +89,8 @@ btnAplicar.addEventListener("click", function(){
     modalColores.style.display = "none";
 });
 
-btnAnadir.addEventListener("click", function(){
-    modalAnadir.style.display = "flex";
+btnAñadir.addEventListener("click", function(){
+    modalAñadir.style.display = "flex";
 });
 
 btnGuardar.addEventListener("click", guardarTarjeta);
@@ -112,7 +113,7 @@ function guardarTarjeta(){
         </div>
         `;
         
-        modalAnadir.style.display = "none";
+        modalAñadir.style.display = "none";
         document.getElementById("titulo").value = "";
         document.getElementById("descripcion").value = "";
         totalTarjetas++;
@@ -120,7 +121,7 @@ function guardarTarjeta(){
 }
 
 function cerrarModales(){
-    modalAnadir.style.display = "none";
+    modalAñadir.style.display = "none";
     modalColores.style.display = "none";
 }
 
