@@ -3,33 +3,62 @@
 
     <estadio>
         <nombre>Camp Nou</nombre>
-        <texto>Campo del Fútbol Club Barcelona, con una capacidad de 99.354</texto>
+        <texto>Campo del Fútbol Club Barcelona, con una capacidad de 99.354 espectadores. Inaugurado en 1957, es el estadio más grande de Europa. Conocido como "el templo del fútbol europeo".</texto>
         <imagen>img/Camp-Nou.webp</imagen>
     </estadio>
 
-
     <estadio>
-        <nombre>Santiago Bernabeu</nombre>
-        <texto>Estadio del Real Madrid, con capacidad para 81.044 espectadores</texto>
+        <nombre>Santiago Bernabéu</nombre>
+        <texto>Estadio del Real Madrid, con capacidad para 81.044 espectadores. Inaugurado en 1947 y recientemente renovado. Ha albergado 4 finales de Champions y la Eurocopa 1964.</texto>
         <imagen>img/Santiago-Bernabéu.jpg</imagen>
     </estadio>
 
     <estadio>
         <nombre>Old Trafford</nombre>
-        <texto>"Teatro de los Sueños", estadio del Manchester United con 74.140 asientos</texto>
+        <texto>"Teatro de los Sueños", estadio del Manchester United con 74.140 asientos. Inaugurado en 1910, sobrevivió a bombardeos en la Segunda Guerra Mundial y fue sede del Mundial 1966.</texto>
         <imagen>img/Old-Trafford.jpg</imagen>
     </estadio>
 
     <estadio>
         <nombre>La Bombonera</nombre>
-        <texto>Estadio de Boca Juniors, con capacidad para 54.000 personas</texto>
+        <texto>Estadio de Boca Juniors, con capacidad para 54.000 personas. Inaugurado en 1940, famoso por su forma irregular y la presión que ejerce su graderío vertical. "La mitad más uno" late aquí.</texto>
         <imagen>img/La-Bombonera.jpg</imagen>
     </estadio>
 
     <estadio>
         <nombre>Maracaná</nombre>
-        <texto>Legendario estadio de Brasil, con capacidad para 78.838 espectadores</texto>
+        <texto>Legendario estadio de Brasil, con capacidad para 78.838 espectadores. Inaugurado para el Mundial 1950, fue sede de las finales de 1950, 2014 y los Juegos Olímpicos 2016.</texto>
         <imagen>img/Maracaná.jpg</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Anfield</nombre>
+        <texto>Estadio del Liverpool FC, con capacidad para 61.276 espectadores. Inaugurado en 1884, es famoso por su ambiente con el himno "You'll Never Walk Alone" y la grada Kop.</texto>
+        <imagen>img/Anfield.jpeg</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Wembley</nombre>
+        <texto>Estadio nacional de Inglaterra, con capacidad para 90.000 espectadores. El actual se inauguró en 2007 con su emblemático arco de 133 metros. Sede de finales de Champions y FA Cup.</texto>
+        <imagen>img/Wembley.jpg</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>San Siro</nombre>
+        <texto>Estadio de AC Milan e Inter de Milán, con capacidad para 80.000 espectadores. Inaugurado en 1926, es conocido por sus torres de esquina y será sede del Mundial 2034.</texto>
+        <imagen>img/San-Siro.webp</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Allianz Arena</nombre>
+        <texto>Estadio del Bayern de Múnich, con capacidad para 75.000 espectadores. Inaugurado en 2005, su fachada de paneles ETFE cambia de color según el equipo que juegue.</texto>
+        <imagen>img/Allianz-Arena.avif</imagen>
+    </estadio>
+
+    <estadio>
+        <nombre>Sánchez Pizjuán</nombre>
+        <texto>Estadio del Sevilla FC, con capacidad para 43.883 espectadores. Inaugurado en 1958, es conocido por su ambiente cálido y ha sido sede de la final de la Champions 1986.</texto>
+        <imagen>img/Sanchez-Pizjuan.webp</imagen>
     </estadio>
 
 </estadios>
