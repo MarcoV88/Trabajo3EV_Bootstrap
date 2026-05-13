@@ -12,7 +12,8 @@ body {
         "body"
         "footer";
 }
-/*Estilos para el header*/
+
+/* Estilos para el header */
 header {
     background-color: #f0f0f0;
     padding: 15px;
@@ -21,10 +22,10 @@ header {
     flex-wrap: wrap;
     gap: 10px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    grid-area: "header";
+    grid-area: header;
 }
 
-/*Estilo para busqueda*/
+/* Estilo para busqueda */
 #busqueda {
     padding: 8px;
     border: 1px solid #ccc;
@@ -32,7 +33,7 @@ header {
     width: 200px;
 }
 
-/*Estilos para el boton de busqueda*/
+/* Estilos para el boton de busqueda */
 #buscar {
     padding: 8px 12px;
     background-color: #007bff;
@@ -41,27 +42,9 @@ header {
     border-radius: 4px;
     cursor: pointer;
 }
-/*Estilo para el botón de modo claro*/
-#claro {
-    padding: 8px 12px;
-    background-color: #f0f0f0;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    cursor: pointer;
-}
 
-/*Estilo para el botón de modo oscuro*/
-#oscuro {
-    padding: 8px 12px;
-    background-color: #333;
-    color: white;
-    border: 1px solid #333;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-/*Estilo para el botón de añadir tarjeta*/
-#anadir {
+/* Estilo para el botón de añadir tarjeta */
+#añadir {
     padding: 8px 16px;
     background-color: #28a745;
     color: white;
@@ -71,58 +54,66 @@ header {
     font-weight: bold;
 }
 
-/*Estilo para la galeria de las tarjetas*/
+/* Estilo para la galeria */
 #galeria {
     padding: 20px;
     background-color: #fafafa;
-    display: grid;
-    grid-template-columns: repeat(5, auto);
-    gap: 20px;
-    align-content: start; 
     grid-area: body;
 }
 
-/*Estilos para las tarjetas*/
-.tarjeta{
+/* Contenedor de fila para las tarjetas (flex para que Bootstrap funcione) */
+#filaTarjetas {
     display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Cada tarjeta ocupa el ancho que tú definiste */
+#filaTarjetas .col {
     flex: 0 1 250px;
     min-width: 200px;
     max-width: 300px;
-    min-height: 350px;
+}
+
+/* Tus estilos originales de tarjeta */
+.tarjeta {
+    display: flex;
     flex-direction: column;
     text-align: left;
     background-color: white;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 10px 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 100%;
 }
 
-.tarjeta img{
+.tarjeta img {
     width: 100%;
     height: 180px;
+    object-fit: cover;
 }
 
-.tarjeta h3{
+.tarjeta h3 {
     margin-left: 10px;
     color: cadetblue;
 }
 
-.tarjeta p{
+.tarjeta p {
     margin-left: 10px;
     color: black;
 }
 
-/*Estilos para el footer*/
+/* Estilos para el footer */
 footer {
     background-color: #333;
     color: white;
     text-align: center;
     padding: 15px;
     margin-top: auto;
-    grid-area: "footer";
+    grid-area: footer;
 }
 
-/*Estilos para el modal de añadir tarjeta y de colores personalizados*/
+/* Tus modales originales */
 .modal {
     display: none;
     position: fixed;
@@ -136,7 +127,6 @@ footer {
     z-index: 1000;
 }
 
-/*Estilos para el contenido del modal*/
 .modal > div {
     background-color: white;
     padding: 25px;
@@ -150,6 +140,21 @@ footer {
     color: #333;
 }
 
+.modal input, .modal textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.modal label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
 .modal button {
     padding: 8px 15px;
     margin: 5px 5px 0 0;
@@ -158,8 +163,7 @@ footer {
     cursor: pointer;
 }
 
-/*Estilos para el modo oscuro*/
-
+/* Modo oscuro */
 body.oscuro header {
     background-color: #222;
     color: white;
@@ -177,16 +181,14 @@ body.oscuro .tarjeta {
     background-color: #333;
 }
 
-body.oscuro .tarjeta-titulo {
+body.oscuro .tarjeta h3 {
     color: white;
 }
 
-body.oscuro .tarjeta-texto {
+body.oscuro .tarjeta p {
     color: #ccc;
 }
 
 body.oscuro footer {
     background-color: #000;
 }
-
-    

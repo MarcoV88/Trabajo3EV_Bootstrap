@@ -4,8 +4,8 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Galería</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <link rel ="stylesheet" href="styles/main.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="styles/main.css">
     </head>
     <body>
         <header>
@@ -25,40 +25,46 @@
             </div>
 
             <button id="añadir">Añadir nueva tarjeta</button>
-            
         </header>
 
-        <main id="galeria"> 
+        <main id="galeria">
+            <div id="filaTarjetas">
+                <!-- Las tarjetas se cargarán aquí -->
+            </div>
         </main>
         
         <footer>
-            <p> Marco Villamediana - Estadios de fútbol - Lenguaje de Marcas</p>
+            <p>Marco Villamediana - Estadios de fútbol - Lenguaje de Marcas</p>
         </footer>
 
-        <div id = "modalAñadir" class="modal" style="display:none">
+        <!-- MODAL AÑADIR (TU MISMO MODAL ORIGINAL, SIN BOOTSTRAP) -->
+        <div id="modalAñadir" class="modal" style="display:none">
             <div>
                 <h3>Añadir Nueva Tarjeta</h3>
                 <input type="text" id="titulo" placeholder="Título">
                 <textarea id="descripcion" placeholder="Descripción"></textarea>
-                <input type="file" id = "imagen" >
+                <input type="file" id="imagen">
                 <button id="guardar">Guardar</button>
                 <button onclick="cerrarModal()">Cancelar</button>
             </div>
         </div>
 
+        <!-- MODAL COLORES (TU MISMO MODAL ORIGINAL, SIN BOOTSTRAP) -->
         <div id="modalColoresPersonalizados" class="modal" style="display:none">
-
             <div>
-                <h3>Fondo</h3>
+                <h3>Personalizar Colores</h3>
+                <label>Color Header:</label>
                 <input type="color" id="colorHeader">
-                <input type="color" id="colorFooter">
+                <label>Color Main:</label>
                 <input type="color" id="colorMain">
+                <label>Color Footer:</label>
+                <input type="color" id="colorFooter">
                 <button id="aplicarEstilos">Aplicar estilos</button>
-                <button onclick="cerrarModalColoresPersonalizados()">Cancelar</button>
+                <button onclick="cerrarModalColores()">Cancelar</button>
             </div>
         </div>
 
     <script src="scripts/script.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     </body>
 </html>
