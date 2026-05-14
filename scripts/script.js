@@ -24,13 +24,13 @@ fetch("data/data.xml").then((response) => response.text())
             const texto = estadio.getElementsByTagName("texto")[0].textContent;
             const imagen = estadio.getElementsByTagName("imagen")[0].textContent;
             
-            // Añado "col" para el grid de Bootstrap, pero mantengo tu estructura
+            // Añado "col" para el grid de Bootstrap, manteniendo la estructura original
             filaTarjetas.innerHTML += `
-                <div class="col">
-                    <div class="tarjeta">
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="tarjeta h-100">
                         <img src="${imagen}" class="tarjeta-imagen">
-                        <div class="tarjeta-contenido">
-                            <h3 class="tarjeta-titulo">${nombre}</h3>
+                        <div class="tarjeta-contenido p-3">
+                            <h3 class="tarjeta-titulo h5">${nombre}</h3>
                             <p class="tarjeta-texto">${texto}</p>
                         </div>
                     </div>
@@ -41,7 +41,7 @@ fetch("data/data.xml").then((response) => response.text())
     })
     .catch(error => {
         console.error("Error cargando el XML:", error);
-        filaTarjetas.innerHTML = '<p style="color:red">Error al cargar los estadios. Revisa la ruta del XML.</p>';
+        filaTarjetas.innerHTML = '<p class="text-danger">Error al cargar los estadios. Revisa la ruta del XML.</p>';
     });
 
 // Búsqueda
@@ -49,7 +49,7 @@ btnBuscar.addEventListener("click", buscarTarjetas);
 
 function buscarTarjetas(){
     const texto = inputBusqueda.value.toLowerCase();
-    const columnas = document.querySelectorAll("#filaTarjetas .col");
+    const columnas = document.querySelectorAll("#filaTarjetas > div");
 
     columnas.forEach((columna) => {
         const titulo = columna.querySelector(".tarjeta-titulo").textContent.toLowerCase();
@@ -82,7 +82,6 @@ if (selectorTemas) {
             modoOscuro = true;
         } 
         else if (tema === "personalizado") {
-            // Usamos TU forma original de abrir modal
             modalColores.style.display = "flex";
         }
     });
@@ -98,11 +97,10 @@ btnAplicar.addEventListener("click", function(){
     document.querySelector("footer").style.backgroundColor = colorFooter;
     galeria.style.backgroundColor = colorMain;
     
-    // Tu forma original de cerrar modal
     modalColores.style.display = "none";
 });
 
-// Abrir modal de añadir tarjeta (TU forma original)
+// Abrir modal de añadir tarjeta 
 btnAñadir.addEventListener("click", function(){
     modalAñadir.style.display = "flex";
 });
@@ -123,18 +121,17 @@ function guardarTarjeta(){
             let imagenSrc = element.target.result;
             
             filaTarjetas.innerHTML += `
-                <div class="col">
-                    <div class="tarjeta">
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="tarjeta h-100">
                         <img src="${imagenSrc}" class="tarjeta-imagen">
-                        <div class="tarjeta-contenido">
-                            <h3 class="tarjeta-titulo">${titulo}</h3>
+                        <div class="tarjeta-contenido p-3">
+                            <h3 class="tarjeta-titulo h5">${titulo}</h3>
                             <p class="tarjeta-texto">${texto}</p>
                         </div>
                     </div>
                 </div>
             `;
         
-            // Tu forma original de cerrar modal
             modalAñadir.style.display = "none";
             
             // Limpiar campos
@@ -147,7 +144,6 @@ function guardarTarjeta(){
     }
 }
 
-// Tus funciones originales de cerrar modales
 function cerrarModal() {
     modalAñadir.style.display = "none";
 }
@@ -159,7 +155,7 @@ function cerrarModalColores() {
 // Función para reiniciar búsqueda
 function reiniciarBusqueda(){
     inputBusqueda.value = "";
-    const columnas = document.querySelectorAll("#filaTarjetas .col");
+    const columnas = document.querySelectorAll("#filaTarjetas > div");
     columnas.forEach((columna) => {
         columna.style.display = "";
     });

@@ -8,59 +8,75 @@
         <link rel="stylesheet" href="styles/main.css">
     </head>
     <body>
-        <header>
-            <h1>Top 10 Estadios más famosos del mundo</h1>
-            <div>
-                <input type="text" id="busqueda" placeholder="Buscar estadios...">
-                <button id="buscar">Buscar</button>
+        <header class="bg-light p-3 shadow-sm">
+            <h1 class="mb-3">Top 10 Estadios más famosos del mundo</h1>
+            <div class="d-flex gap-2 mb-3">
+                <input type="text" id="busqueda" class="form-control w-auto" placeholder="Buscar estadios...">
+                <button id="buscar" class="btn btn-primary">Buscar</button>
             </div>
 
-            <div>
-                <label for="selectorTemas">Seleccionar Tema:</label>
-                <select id="selectorTemas">
+            <div class="d-flex gap-2 align-items-center mb-3">
+                <label for="selectorTemas" class="fw-bold">Seleccionar Tema:</label>
+                <select id="selectorTemas" class="form-select w-auto">
                     <option value="claro">Modo Claro</option>
                     <option value="oscuro">Modo Oscuro</option>
                     <option value="personalizado">Modo Personalizado</option>
                 </select>
             </div>
 
-            <button id="añadir">Añadir nueva tarjeta</button>
+            <button id="añadir" class="btn btn-success">Añadir nueva tarjeta</button>
         </header>
 
-        <main id="galeria">
-            <div id="filaTarjetas">
+        <main id="galeria" class="container py-4">
+            <div class="row g-4" id="filaTarjetas">
                 <!-- Las tarjetas se cargarán aquí -->
             </div>
         </main>
         
-        <footer>
-            <p>Marco Villamediana - Estadios de fútbol - Lenguaje de Marcas</p>
+        <footer class="bg-dark text-white text-center py-3 mt-auto">
+            <p class="mb-0">Marco Villamediana - Estadios de fútbol - Lenguaje de Marcas</p>
         </footer>
 
-        <!-- MODAL AÑADIR (TU MISMO MODAL ORIGINAL, SIN BOOTSTRAP) -->
+        <!-- MODAL AÑADIR -->
         <div id="modalAñadir" class="modal" style="display:none">
-            <div>
-                <h3>Añadir Nueva Tarjeta</h3>
-                <input type="text" id="titulo" placeholder="Título">
-                <textarea id="descripcion" placeholder="Descripción"></textarea>
-                <input type="file" id="imagen">
-                <button id="guardar">Guardar</button>
-                <button onclick="cerrarModal()">Cancelar</button>
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Añadir Nueva Tarjeta</h3>
+                    </div>
+                    <div class="modal-body">
+                        <input type="text" id="titulo" class="form-control mb-2" placeholder="Título">
+                        <textarea id="descripcion" class="form-control mb-2" placeholder="Descripción" rows="3"></textarea>
+                        <input type="file" id="imagen" class="form-control mb-2">
+                    </div>
+                    <div class="modal-footer">
+                        <button id="guardar" class="btn btn-primary">Guardar</button>
+                        <button onclick="cerrarModal()" class="btn btn-secondary">Cancelar</button>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <!-- MODAL COLORES (TU MISMO MODAL ORIGINAL, SIN BOOTSTRAP) -->
+        <!-- MODAL COLORES -->
         <div id="modalColoresPersonalizados" class="modal" style="display:none">
-            <div>
-                <h3>Personalizar Colores</h3>
-                <label>Color Header:</label>
-                <input type="color" id="colorHeader">
-                <label>Color Main:</label>
-                <input type="color" id="colorMain">
-                <label>Color Footer:</label>
-                <input type="color" id="colorFooter">
-                <button id="aplicarEstilos">Aplicar estilos</button>
-                <button onclick="cerrarModalColores()">Cancelar</button>
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Personalizar Colores</h3>
+                    </div>
+                    <div class="modal-body">
+                        <label class="form-label">Color Header:</label>
+                        <input type="color" id="colorHeader" class="form-control form-control-color mb-2">
+                        <label class="form-label">Color Main:</label>
+                        <input type="color" id="colorMain" class="form-control form-control-color mb-2">
+                        <label class="form-label">Color Footer:</label>
+                        <input type="color" id="colorFooter" class="form-control form-control-color mb-2">
+                    </div>
+                    <div class="modal-footer">
+                        <button id="aplicarEstilos" class="btn btn-primary">Aplicar estilos</button>
+                        <button onclick="cerrarModalColores()" class="btn btn-secondary">Cancelar</button>
+                    </div>
+                </div>
             </div>
         </div>
 
